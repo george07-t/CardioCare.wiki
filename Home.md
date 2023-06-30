@@ -2,10 +2,12 @@
 
 ### CardioCare: Track and Improve Heart Health
 
+![smartphone(2)](https://github.com/george07-t/CardioCare/assets/68592871/c30a7fdf-614b-4ba2-aa8f-5a9c70c89e33)
+
 **CardioCare** is an Android app designed to help you monitor, record, and improve your heart health. With CardioCare, you can stay informed about your blood pressure and heart rate, empowering you to take control of your cardiovascular well-being.
 
+***
 
-![smartphone(2)](https://github.com/george07-t/CardioCare/assets/68592871/c30a7fdf-614b-4ba2-aa8f-5a9c70c89e33)
 
 ### Project Members
 <table>
