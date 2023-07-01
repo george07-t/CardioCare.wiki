@@ -36,7 +36,7 @@
 - Personalized Insights
 - Actionable Feedback
 - Intuitive Interface
-- User Details(Login, Signup, Profile)
+- User Authentications (Login, Signup, Profile)
 
 ### Important Links
 
