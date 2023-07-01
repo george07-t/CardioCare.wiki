@@ -40,9 +40,9 @@
 
 ### Important Links
 
-- <a href="https://github.com/george07-t/CardioCare/wiki/Mock-Up" target="_blank>Mock Up</a>
-- <a href="https://github.com/george07-t/CardioCare/assets/68592871/90cfb83c-5bab-4a42-a16f-bcc9355099ac" target="_blank>UML Design</a>
-- <a href="https://george07-t.github.io/CardioCare/" target="_blank>JavaDoc</a>
-- <a href="https://github.com/users/george07-t/projects/1" target="_blank>Task Management</a>
+- <a href="https://github.com/george07-t/CardioCare/wiki/Mock-Up">Mock Up</a>
+- <a href="https://github.com/george07-t/CardioCare/assets/68592871/90cfb83c-5bab-4a42-a16f-bcc9355099ac">UML Design</a>
+- <a href="https://george07-t.github.io/CardioCare/">JavaDoc</a>
+- <a href="https://github.com/users/george07-t/projects/1">Task Management</a>
 
 Taking care of your heart is essential for a healthier future. Let CardioCare be your companion in monitoring and improving your heart health. Stay informed, take control, and embark on a journey towards a healthier heart!
