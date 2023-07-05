@@ -14,7 +14,7 @@
  </tr>
  <tr>
    <td>George Tonmoy Roy</td>
-   <td>masudur Rahman Rabby</td>
+   <td>Masudur Rahman Rabby</td>
 </tr>
 <tr>
    <td>Roll: 1907114</td>
