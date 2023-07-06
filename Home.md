@@ -26,14 +26,6 @@
 </tr>
 </table>
 
-### Features
-
-- Heart Rate Monitoring
-- Blood Pressure Tracking
-- Personalized Insights
-- Actionable Feedback
-- Intuitive Interface
-- User Authentications (Login, Signup, Profile)
 
 ### Important Links
 
