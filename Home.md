@@ -36,7 +36,7 @@
 - <a href="https://github.com/george07-t/CardioCare/assets/68592871/22a97d64-6151-44fe-badf-ee93a91d7c66">Project Video</a>
 - <a href="https://github.com/george07-t/CardioCare/assets/68592871/1569206e-2c73-4fda-8fd4-f7f78e0f042e">Unit Test</a>
 - <a href="https://app.travis-ci.com/github/george07-t/CardioCare">Travis CI Continious Integration</a>
-- <a href="https://github.com/users/george07-t/projects/1">Ui Test</a>
+- <a href="https://github.com/george07-t/CardioCare/wiki/Uint-&-Ui-Test#ui-test">Ui Test</a>
 
 
 Taking care of your heart is essential for a healthier future. Let CardioCare be your companion in monitoring and improving your heart health. Stay informed, take control, and embark on a journey towards a healthier heart!
