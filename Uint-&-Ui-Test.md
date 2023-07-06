@@ -10,3 +10,6 @@ https://github.com/george07-t/CardioCare/assets/68592871/a0bb2094-ac97-4415-b243
 ![Screenshot (558)](https://github.com/george07-t/CardioCare/assets/68592871/b76e6ddb-d8d0-470d-89be-1fbb5ef22045)
 
 # Ui Test
+* There is an error
+
+![Screenshot (560)](https://github.com/george07-t/CardioCare/assets/68592871/2470021f-e118-4b5b-a255-b54cdb5c8919)
